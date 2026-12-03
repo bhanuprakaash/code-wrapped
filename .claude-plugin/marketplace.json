@@ -1,7 +1,7 @@
 {
   "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
   "name": "code-wrapped",
-  "description": "Code Wrapped: a Spotify-Wrapped-style year in review of your Claude Code usage.",
+  "description": "Code Wrapped: a year in review of your Claude Code usage.",
   "owner": {
     "name": "bhanuprakaash"
   },

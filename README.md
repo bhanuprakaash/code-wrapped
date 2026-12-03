@@ -1,7 +1,7 @@
 # Code Wrapped
 
-Your year in Claude Code, in the style of Spotify Wrapped. It is a Claude Code plugin: ask Claude for "claude wrap"
-and it reads your local Claude Code history, plays your year back as story cards, and lets you export a share card.
+Your year in Claude Code, played back as story cards. Code Wrapped is a Claude Code plugin: ask Claude for "claude
+wrap" and it reads your local Claude Code history, plays your year back, and lets you export a share card.
 
 Unofficial fan project. Not affiliated with or endorsed by Anthropic.
 
@@ -23,7 +23,7 @@ To update later: `/plugin marketplace update code-wrapped`. To remove: `/plugin 
 
 ## What you get
 
-Story cards that play like Spotify Wrapped: prompts, tokens, top repos, busiest month, coding hours, tool calls,
+Story cards that play one after another: prompts, tokens, top repos, busiest month, coding hours, tool calls,
 subagents, models, personal bests, your most-typed words, and a persona. Then the fun ones: how often you said
 "please" (and "thank you"), your favourite one-word prompt, a frustration index, your latest-night prompt, how many
 `rm -rf` Claude ran for you, and how many commits it made.

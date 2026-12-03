@@ -1,6 +1,6 @@
 ---
 name: wrap
-description: Build a Spotify-Wrapped-style year in review of the user's Claude Code usage (prompts, sessions, tokens, models, repos, tools, subagents, skills, coding hours, persona) as swipeable HTML story cards with PNG download. Use for "claude wrap", "claude code wrapped", "code wrapped", "my year in Claude Code", "usage wrapped", or /code-wrapped:wrap.
+description: Build a year-in-review of the user's Claude Code usage (prompts, sessions, tokens, models, repos, tools, subagents, skills, coding hours, persona) as swipeable HTML story cards with PNG download. Use for "claude wrap", "claude code wrapped", "code wrapped", "my year in Claude Code", "usage wrapped", or /code-wrapped:wrap.
 ---
 
 # Claude Code Wrapped
