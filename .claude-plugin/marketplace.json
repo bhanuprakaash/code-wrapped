@@ -1,0 +1,20 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "code-wrapped",
+  "description": "Code Wrapped: a Spotify-Wrapped-style year in review of your Claude Code usage.",
+  "owner": {
+    "name": "bhanuprakaash"
+  },
+  "plugins": [
+    {
+      "name": "code-wrapped",
+      "description": "Your year in Claude Code as story cards: prompts, tokens, repos, models, subagents, coding hours, fun stats and a persona, plus a share studio that exports PNGs. Runs locally.",
+      "author": {
+        "name": "bhanuprakaash"
+      },
+      "source": "./plugins/code-wrapped",
+      "category": "productivity",
+      "homepage": "https://github.com/bhanuprakaash/code-wrapped"
+    }
+  ]
+}

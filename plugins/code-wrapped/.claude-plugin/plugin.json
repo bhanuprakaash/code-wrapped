@@ -1,0 +1,17 @@
+{
+  "name": "code-wrapped",
+  "description": "Your year in Claude Code as Spotify-Wrapped-style story cards and shareable PNGs. Reads only local files.",
+  "version": "1.0.0",
+  "author": {
+    "name": "bhanuprakaash"
+  },
+  "homepage": "https://github.com/bhanuprakaash/code-wrapped",
+  "license": "MIT",
+  "keywords": [
+    "claude-code",
+    "wrapped",
+    "year-in-review",
+    "stats"
+  ],
+  "icon": ".claude-plugin/icon.png"
+}
